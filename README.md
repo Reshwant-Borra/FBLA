@@ -15,6 +15,7 @@ A web application for discovering and supporting local businesses in your commun
 
 ### Additional Features
 
+- **Interactive Help Menu** - Searchable Q&A with feature explanations and keyboard shortcuts
 - Report generation with filtering and export (TXT/CSV)
 - Responsive design for mobile and desktop
 - Accessibility features (keyboard navigation, ARIA labels, screen reader support)
@@ -76,7 +77,8 @@ business-boost/
 │   │   ├── FavoritesButton.tsx
 │   │   ├── VerificationModal.tsx
 │   │   ├── Navigation.tsx
-│   │   └── Header.tsx
+│   │   ├── Header.tsx
+│   │   └── HelpMenu.tsx
 │   ├── pages/                  # Page components
 │   │   ├── HomePage.tsx
 │   │   ├── BusinessDetailPage.tsx
@@ -138,6 +140,13 @@ business-boost/
 4. Click "Generate Report" to preview
 5. Export as TXT or CSV file
 
+### Getting Help
+
+- Click the help icon (?) in the header to open the interactive help menu
+- Search for topics or browse by category
+- View keyboard shortcuts for efficient navigation
+- Expand Q&A sections to learn about specific features
+
 ## Code Quality
 
 - Well-commented code throughout
@@ -155,6 +164,8 @@ business-boost/
 - Skip to main content link
 - Semantic HTML structure
 - High contrast colors
+- Interactive help menu with searchable Q&A
+- Comprehensive UX design documentation (see UX_DESIGN_RATIONALE.md)
 
 ## Browser Support
 
